@@ -1,0 +1,65 @@
+.taskList {
+  list-style: none;
+  padding: 0;
+  margin-top: 2rem;
+}
+
+.task-item {
+  display: grid;
+  grid-template-columns: 60px 1fr 60px 140px;
+  align-items: center;
+  gap: 1rem;
+
+  padding: 1rem;
+  margin-bottom: 1rem;
+
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1.2rem;
+}
+
+.task-id {
+  text-align: center;
+  font-weight: bold;
+}
+
+.task-title {
+  word-break: break-word;
+}
+
+.task-item input[type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.task-item button {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.inputdata {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.inputdata input {
+  flex: 1;
+  padding: 0.8rem;
+  font-size: 1.2rem;
+}
+
+.inputdata button {
+  padding: 0.8rem 1.2rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
